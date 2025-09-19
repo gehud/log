@@ -16,6 +16,9 @@ exclude = ["rfcs/**/*"]
 rust-version = "1.61.0"
 edition = "2021"
 
+[lib]
+crate-type = ["lib", "dylib"]
+
 [package.metadata.docs.rs]
 features = ["std", "serde", "kv_std", "kv_sval", "kv_serde"]
 
